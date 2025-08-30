@@ -34,12 +34,12 @@ Whether you’re a **crypto entrepreneur, DeFi builder, or meme coin creator**, 
 - Cross-platform DEX integration (Raydium, PumpSwap, Meteora, OpenBook)
 
 ### 🔹 Market Making bot
-- **[Multi-wallet trading](https://www.solz.app/wallet/manage)**: Trade tokens across multiple wallets with bundled transactions for Pump Fun, PumpSwap, Raydium, Meteora, and Jupiter.
+- **[Multi-wallet Management](https://www.solz.app/wallet/manage)**: Seamlessly manage multiple wallets — trade, collect, burn tokens with ease.
 - **[Automated market making](https://www.solz.app/market-maker/buy)**: Create and manage liquidity pools, set up buy/sell strategies, and automate token trading.
 - **Bundler support**: Execute complex market making operations in a single transaction for speed and MEV protection.
 
 ### 🔹 Advanced Features
-- **Jito integration** and **Solana Priority fees" to optimize transaction landing
+- **Jito integration** and **Solana Priority fees** integration to optimize transactions landing 
 - [Token snapshot tools for airdrops](https://www.solz.app/token-snapshot)
 - [Affiliate & referral program](https://www.solz.app/affiliate)
 - [SOL incineration tools](https://www.solz.app/token/sol-incinerator)
@@ -49,7 +49,7 @@ Whether you’re a **crypto entrepreneur, DeFi builder, or meme coin creator**, 
 ## ⚙️ Technical Stack
 - **Frontend**: Next.js 15, React 19, TypeScript, TailwindCSS
 - **Database**: PostgreSQL + Prisma ORM, Redis
-- **Blockchain**: Solana Web3.js, Metaplex, Raydium SDK, Anchor
+- **Blockchain**: Solana Web3.js, Metaplex, Raydium SDK, Pumpfun SDK, Meteora SDK, Anchor
 - **Package Manager**: pnpm
 - **GPU Infrastructure**: Custom GPU clusters optimized for cryptographic address generation with parallel processing
 
@@ -61,7 +61,6 @@ Whether you’re a **crypto entrepreneur, DeFi builder, or meme coin creator**, 
 - **Traders & liquidity providers**
 - **Non-technical users** who want no-code token creation
 - **Vanity address seekers** for branding & marketing
-- **Enterprise clients** needing bulk vanity addresses
 
 ---
 
